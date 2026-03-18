@@ -1,0 +1,33 @@
+# --- THE LYNCHPIN (Secrets) ---
+.env
+*.env
+.secret
+credentials.json
+
+# --- THE BLOAT (Dependencies) ---
+node_modules/
+venv/
+env/
+dist/
+build/
+.next/
+
+# --- THE JUNK (Python/JS Cache) ---
+__pycache__/
+*.pyc
+.npm
+.eslintcache
+
+# --- THE NOISE (OS/IDE) ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# --- THE TRASH (Logs/Data) ---
+*.log
+npm-debug.log*
+yarn-error.log*
+/data/
+/temp/
